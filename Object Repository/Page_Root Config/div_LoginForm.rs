@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_LoginForm</name>
+   <tag></tag>
+   <elementGuidId>f1721535-f7f5-48a7-a27a-eccbc3aff37a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='single-spa-application:@app/layout']/div/div[2]/div/div/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>12ed1fbe-82fa-4042-a65a-85b89cc6328c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full bg-surface-0 dark:bg-surface-900 py-20 px-8 sm:px-20</value>
+      <webElementGuid>96ee9c19-c067-4a71-b566-20aa466ca147</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Hệ Thống Quản Lý Dự Án Tập Trung Tài khoảnMật khẩuEnter a passwordGhi nhớ đăng nhậpQuên mật khẩu?Đăng nhậpĐăng ký tài khoản</value>
+      <webElementGuid>fc43ece7-7216-427b-8948-a058e5664b76</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;single-spa-application:@app/layout&quot;)/div[@class=&quot;single-spa-container&quot;]/div[@class=&quot;bg-surface-50 dark:bg-surface-950 flex items-center justify-center min-h-screen min-w-[100vw] overflow-hidden&quot;]/div[@class=&quot;flex flex-col items-center justify-center&quot;]/div[1]/div[@class=&quot;w-full bg-surface-0 dark:bg-surface-900 py-20 px-8 sm:px-20&quot;]</value>
+      <webElementGuid>b6cf6ce0-56d6-418b-8dab-f85985a7eed0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='single-spa-application:@app/layout']/div/div[2]/div/div/div</value>
+      <webElementGuid>78a1f72c-25b3-4ff9-9081-048600b03078</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Overlay'])[1]/following::div[4]</value>
+      <webElementGuid>4905c0bd-80a1-43e4-b9a4-60e585e1f827</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Static'])[1]/following::div[4]</value>
+      <webElementGuid>52229ea9-f445-4b83-ade3-d392319c8145</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div</value>
+      <webElementGuid>bfee1129-8185-4d91-8746-af3e02752a3f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = ' Hệ Thống Quản Lý Dự Án Tập Trung Tài khoảnMật khẩuEnter a passwordGhi nhớ đăng nhậpQuên mật khẩu?Đăng nhậpĐăng ký tài khoản' or . = ' Hệ Thống Quản Lý Dự Án Tập Trung Tài khoảnMật khẩuEnter a passwordGhi nhớ đăng nhậpQuên mật khẩu?Đăng nhậpĐăng ký tài khoản')]</value>
+      <webElementGuid>3e34b7e0-859d-4c88-812d-d6dc3067a4b4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
