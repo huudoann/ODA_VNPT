@@ -9,12 +9,8 @@ import cucumber.api.java.en.*
 class EditProductPropertyStepDefs {
 
 	@And('I click on the "Edit" icon of product property {string}')
-	def clickEditIconOfProduct(String propertyID) {
-		TestObject editIcon = new TestObject("dynamicEditIcon")
-		editIcon.addProperty("xpath",
-				com.kms.katalon.core.testobject.ConditionType.EQUALS,
-				"//tr[td[text()='" + propertyID + "']]//span[contains(@class, 'edit-icon')]"
-				)
+	def clickEditIconAtRow(String index) {
+		TestObject editIcon = findTestObject('Object Repository/Page/Page_ProductProperty/span_ButtonEditProductProperty', [('index') : index.toString()])
 
 		WebUI.waitForElementClickable(editIcon, 5)
 		WebUI.click(editIcon)
@@ -24,7 +20,7 @@ class EditProductPropertyStepDefs {
 	def inputIntoField(String value, String fieldName) {
 		switch (fieldName.toLowerCase()) {
 			case "parent product":
-				TestObject parentProductInput = findTestObject('Object Repository/Page_ProductProperty/input__EditParentProductPropertyName')
+				TestObject parentProductInput = findTestObject('Object Repository/Page/Page_ProductProperty/input__EditParentProductPropertyName')
 				WebUI.clearText(parentProductInput)
 				WebUI.setText(parentProductInput, value)
 				break
@@ -37,7 +33,7 @@ class EditProductPropertyStepDefs {
 	def navigateToTab(String tabName) {
 		switch (tabName.toLowerCase()) {
 			case "specification":
-				WebUI.click(findTestObject('Object Repository/Page_ProductProperty/div_EditPropertySpecificationProductProperty'))
+				WebUI.click(findTestObject('Object Repository/Page/Page_ProductProperty/div_EditPropertySpecificationProductProperty'))
 				break
 			default:
 				throw new IllegalArgumentException("Unsupported tab: " + tabName)
@@ -48,10 +44,13 @@ class EditProductPropertyStepDefs {
 	def clickButton(String buttonLabel) {
 		switch (buttonLabel.toLowerCase()) {
 			case "save":
-				TestObject saveBtn = findTestObject('Object Repository/Page_ProductProperty/button_SaveEdit')
-				WebUI.waitForElementClickable(saveBtn, 5)
-				WebUI.click(saveBtn)
-				WebUI.delay(1)
+				String xpathTemplate = "//button[.//span[normalize-space(text())='${btnText}']]"
+				String xpath = xpathTemplate.replace('${btnText}', buttonLabel)
+
+				TestObject dynamicButton = new TestObject("dynamicButton")
+				dynamicButton.addProperty("xpath", com.kms.katalon.core.testobject.ConditionType.EQUALS, xpath)
+
+				WebUI.click(dynamicButton)
 				break
 			default:
 				throw new IllegalArgumentException("Unsupported button: " + buttonLabel)
@@ -63,7 +62,7 @@ class EditProductPropertyStepDefs {
 		boolean isAnyVisible = false
 
 		def elementsToCheck = [
-			'Object Repository/Page_ProductProperty/div_NotificationUpdateProductPropertySuccessfully'
+			'Object Repository/Page/Page_ProductProperty/span_NotificationUpdateProductPropertySuccessfully'
 		]
 
 		for (def path : elementsToCheck) {

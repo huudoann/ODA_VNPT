@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Reload</name>
+   <tag></tag>
+   <elementGuidId>73ae0d3e-7ac7-4dcb-8faf-747e0f93730b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[contains(@class, 'p-button-icon-only') and .//i[contains(@class, 'pi-undo')]]
+</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>DIV</value>
+      <webElementGuid>a871175e-601f-425a-a644-05c0ef17bc83</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>xpath1754963613803</value>
+      <webElementGuid>89a59edf-368d-4cc3-bf1d-1ef2e4eae634</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

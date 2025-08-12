@@ -47,13 +47,13 @@ import cucumber.api.java.en.When
 class Navigate_To_Product_Property {
 	@When('I click on module {string}')
 	def click_on_module(String moduleName) {
-		TestObject module = findTestObject('Object Repository/Page_Root Config/Module_EPC', [('name') : moduleName])
+		TestObject module = findTestObject('Object Repository/Page/Page_MainPage/Module_Dashboard', [('name') : moduleName])
 		WebUI.click(module)
 	}
 
 	@And('I click on {string}')
 	def click_on_menu_item(String menuName) {
-		TestObject menuItem = findTestObject('Object Repository/Page_ProductProperty/button_PropertyManagement', [('name') : menuName])
+		TestObject menuItem = findTestObject('Object Repository/Page/Page_ProductProperty/button_Item', [('name') : menuName])
 		WebUI.click(menuItem)
 	}
 }

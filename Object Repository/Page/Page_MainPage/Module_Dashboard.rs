@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Module_Dashboard</name>
+   <tag></tag>
+   <elementGuidId>1dbad5b6-a36d-4864-8c10-9738a9ed08ef</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[contains(@href, '/#/') and normalize-space(text())='${name}']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>DIV</value>
+      <webElementGuid>460f19a2-8dde-4cc5-a2a1-6044207a2bb4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>xpath1754021904572</value>
+      <webElementGuid>1bfdd624-a2d1-4e5e-9f49-fa318829b497</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>small_ProductGroupIsRequired</name>
+   <tag></tag>
+   <elementGuidId>94c8df56-294f-4d7a-a98c-4d493ea25c3c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//small[text()='Product Group is required']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>DIV</value>
+      <webElementGuid>33713cbb-3d12-4cc0-8975-d8de04d3b9db</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>xpath1754380852902</value>
+      <webElementGuid>373506e3-ce12-4412-9988-795fe4a62bdf</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

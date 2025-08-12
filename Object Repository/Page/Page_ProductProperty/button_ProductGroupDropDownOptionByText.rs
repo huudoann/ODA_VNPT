@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_ProductGroupDropDownOptionByText</name>
+   <tag></tag>
+   <elementGuidId>adb4923c-06a5-40c6-8742-aa3477711066</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//li[contains(@class, 'p-select-option')]//span[normalize-space(text())='${optionText}']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>DIV</value>
+      <webElementGuid>10670722-70ee-46a1-af02-b4f77954c0af</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>xpath1754379914507</value>
+      <webElementGuid>15e448b6-d3e8-48e7-9832-9c8423a631a2</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

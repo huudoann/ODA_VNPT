@@ -14,17 +14,17 @@ class LoginSteps {
 
 	@When("I input username {string} and password {string}")
 	def inputCredentials(String username, String password) {
-		WebUI.setText(findTestObject('Page_Root Config/input_EmailAddress'), username)
-		WebUI.setEncryptedText(findTestObject('Page_Root Config/input_Password'), password)
+		WebUI.setText(findTestObject('Object Repository/Page/Page_MainPage/input_EmailAddress'), username)
+		WebUI.setEncryptedText(findTestObject('Object Repository/Page/Page_MainPage/input_Password'), password)
 	}
 
 	@And("I click the login button")
 	def clickLoginButton() {
-		WebUI.click(findTestObject('Page_Root Config/button_LoginButton'))
+		WebUI.click(findTestObject('Object Repository/Page/Page_MainPage/button_LoginButton'))
 	}
 
 	@Then("I should be redirected to the homepage")
 	def verifyHomePage() {
-		WebUI.verifyElementPresent(findTestObject('Page_Root Config/div_HomePage'), 10)
+		WebUI.verifyElementPresent(findTestObject('Object Repository/Page/Page_MainPage/div_HomePage'), 10)
 	}
 }

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_ProductGroupDropDown</name>
+   <tag></tag>
+   <elementGuidId>a8448bab-e8c8-4f31-ac8b-85d8dd8d7737</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@class='p-select-label p-placeholder' and normalize-space()='Select product group']
+</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>DIV</value>
+      <webElementGuid>5f9f7398-a6ec-45b2-b277-b8061a825af5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>xpath1754379659582</value>
+      <webElementGuid>3c38efb3-3bd2-48e3-a0a0-95fa95529052</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
